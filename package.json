@@ -1,0 +1,1 @@
+{"name":"vantix-portfolio","version":"1.0.0","private":true,"description":"Vantix agency portfolio and inquiry endpoint","scripts":{"start":"node server.js","test":"node --test test/server.test.js"},"engines":{"node":">=20"}}
